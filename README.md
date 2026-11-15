@@ -49,4 +49,6 @@ ProtoIndigo — A programming language and runtime project exploring compiler an
 
 Victor Botelho A.
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=victorbotelhoa&layout=compact&theme=tokyonight)
+
 </div>
